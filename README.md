@@ -30,6 +30,15 @@ Every workflow skill follows a four-step execution pattern:
 3. **Preflight confirmation before writes**: Presents the target app, destination record or channel, and full payload for explicit user approval before calling `execute_zapier_write_action`.
 4. **Post-action verification**: Confirms the created or updated record ID and link, and reads back key fields when supported.
 
+## Contributing
+
+This repository is published from an internal Zapier source, so it does not accept direct changes:
+
+- **Found a problem or have an idea?** Open an issue with the skill name, what you expected, and what happened. A Zapier maintainer makes the change in the internal source, and it appears here with the next publish.
+- **Pull requests** are not merged. A maintainer may use one as a reference for an upstream change, and will close it.
+
+See [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md).
+
 ## Documentation, Legal & Support
 
 - **Documentation**: https://docs.zapier.com/mcp/home
