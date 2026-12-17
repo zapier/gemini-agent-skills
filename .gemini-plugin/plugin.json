@@ -1,0 +1,37 @@
+{
+  "name": "zapier-workflows",
+  "displayName": "Zapier",
+  "version": "0.1.0",
+  "description": "Get work done across Gmail, Google Sheets, Slack, your CRM, help desk, and social channels from Gemini Agent, plus 10,000+ other apps through Zapier: turn emails into tasks, post status digests, follow up on new leads and booked meetings, log calls to the CRM, reply to support tickets, and publish to YouTube, Instagram, and LinkedIn.",
+  "author": {
+    "name": "Zapier",
+    "email": "support@zapier.com",
+    "url": "https://zapier.com"
+  },
+  "homepage": "https://docs.zapier.com/mcp/home",
+  "privacyPolicyUrl": "https://zapier.com/privacy",
+  "license": "MIT",
+  "keywords": [
+    "zapier",
+    "mcp",
+    "workflows",
+    "google-workspace",
+    "crm",
+    "slack",
+    "project-management",
+    "customer-support",
+    "social-media",
+    "automation"
+  ],
+  "skills": [
+    "./skills/zapier-quickstart/SKILL.md",
+    "./skills/zapier-email-to-tasks/SKILL.md",
+    "./skills/zapier-weekly-status-digest/SKILL.md",
+    "./skills/zapier-new-lead-follow-up/SKILL.md",
+    "./skills/zapier-meeting-booked/SKILL.md",
+    "./skills/zapier-call-logging/SKILL.md",
+    "./skills/zapier-ticket-lookup-reply/SKILL.md",
+    "./skills/zapier-social-publishing/SKILL.md"
+  ],
+  "mcpServers": "./.mcp.json"
+}
